@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>    
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+.explore-grid-container {
+  column-count: 3;
+  column-gap: 15px;
+  width: 90%;
+  margin: 20px auto;
+  box-sizing: border-box;
+}
+.grid-item {
+  display: inline-block;
+  width: 100%;
+  background-color: #ffffff; 
+  border-radius: 8px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 15px;
+  overflow: hidden;
+  vertical-align: top;
+}
+.grid-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 992px) {
+  .explore-grid-container {
+    column-count: 2;
+  }
+}
+@media (max-width: 600px) {
+  .explore-grid-container {
+    column-count: 1;
+  }
+}
+    </style>
+</head>
+<body>
+    <div class="explore-grid-container">
+        <div class="grid-item">
+          <img src="image 1.jpg" alt="Description of image 1">
+        </div>
+        <div class="grid-item">
+          <img src="image 2.jpg" alt="Description of image 2">
+        </div>
+        <div class="grid-item">
+          <img src="image 3.jpg" alt="Description of image 3">
+        </div>
+        <div class="grid-item">
+          <img src="image 4.jpg" alt="Description of image 4">
+        </div>
+        <div class="grid-item">
+          <img src="image 5.jpg" alt="Description of image 5">
+        </div>
+        <div class="grid-item">
+          <img src="image 6.jpg" alt="Description of image 6">
+        </div>
+        <div class="grid-item">
+          <img src="image 7.jpg" alt="Description of image 6">
+        </div>
+        <div class="grid-item"><img src="001.jpg" alt=""></div>
+        <div class="grid-item"><img src="002.jpg" alt=""></div>
+        <div class="grid-item"><img src="003.jpg" alt=""></div>
+        <div class="grid-item"><img src="004.jpg" alt=""></div>
+        <div class="grid-item"><img src="005.jpg" alt=""></div>
+        <div class="grid-item"><img src="006.jpg" alt=""></div>
+        <div class="grid-item"><img src="007.jpg" alt=""></div>
+        <div class="grid-item"><img src="008.jpg" alt=""></div>
+        <div class="grid-item"><img src="009.jpg" alt=""></div>
+        <div class="grid-item"><img src="010.jpg" alt=""></div>
+    </div>
+</body>
+</html>
